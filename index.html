@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard - CodingCamp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <button id="theme-toggle" class="floating-toggle">☀️</button>
+    <main>
+        <section id="greeting-section">
+            <h1 id="time">00:00:00</h1>
+            <h2 id="date">Hari, Tanggal Bulan Tahun</h2>
+            <h3 id="say-hello">Selamat Datang!</h3>
+            <input type="text" id="user-name-input" placeholder="Masukkan namamu...">
+        </section>
+
+        <section id="timer-section">
+            <h2>Focus Timer</h2>
+            <input type="number" id="custom-minutes" placeholder="Menit" min="1" max="60">
+            <div id="timer-display">25:00</div>
+            <button id="start-btn">Start</button>
+            <button id="stop-btn">Stop</button>
+            <button id="reset-btn">Reset</button>
+        </section>
+
+        <section id="todo-section">
+            <h2>Daftar Tugas</h2>
+            <div>
+                <input type="text" id="todo-input" placeholder="Tambah tugas baru...">
+                <button id="add-todo-btn">Tambah</button>
+            </div>
+            <ul id="todo-list">
+            </ul>
+        </section>
+
+        <section id="links-section">
+            <h2>Quick Links</h2>
+            <div>
+                <input type="text" id="link-name" placeholder="Nama Situs (Contoh: Google)">
+                <input type="text" id="link-url" placeholder="URL (Contoh: https://google.com)">
+                <button id="add-link-btn">Tambah Link</button>
+            </div>
+            <div id="links-container"></div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

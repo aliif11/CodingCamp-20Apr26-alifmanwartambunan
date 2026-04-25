@@ -1,0 +1,156 @@
+/* Pengaturan Dasar & Font */
+:root {
+    --bg-color: #e53935;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --accent-color: #b71c1c;
+    --button-bg: #d32f2f;
+}
+
+/* Challenge 1: Dark Mode Styles */
+body.dark-mode {
+    --bg-color: #2c2c2c;
+    --card-bg: #3d3d3d;
+    --text-color: #f0f0f0;
+    --accent-color: #bb86fc;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Layout Grid Utama */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Styling Section sebagai Kartu */
+section {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+/* Greeting Section (Membentang di baris pertama) */
+#greeting-section {
+    grid-column: 1 / span 2;
+}
+
+#time {
+    font-size: 3rem;
+    margin: 10px 0;
+    color: var(--accent-color);
+}
+
+/* Timer Display */
+#timer-display {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: var(--accent-color);
+}
+
+/* Input & Button Styling */
+input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--button-bg);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* To-Do List Styling */
+#todo-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#todo-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Quick Links Buttons */
+#links-container button {
+    background-color: #eef2f7;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+body.dark-mode #links-container button {
+    background-color: #555;
+    color: #fff;
+}
+
+/* Responsive untuk layar HP */
+@media (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+    #greeting-section {
+        grid-column: 1;
+    }
+}
+
+/* Floating Theme Toggle Button */
+.floating-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px; /* Ini yang akan menarik tombol ke pojok kanan */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid var(--accent-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.floating-toggle:hover {
+    transform: scale(1.1) rotate(15deg);
+}
